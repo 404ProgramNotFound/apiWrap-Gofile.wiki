@@ -21,6 +21,3 @@ api.getBestServer((err,body)=>{
 });
 ```
 
-## License
-
-MIT © [BDream](https://github.com/404ProgramNotFound)
